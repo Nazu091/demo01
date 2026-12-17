@@ -28,5 +28,3 @@ jobs:
       # Bước 3: Chạy lệnh build và thực thi toàn bộ Unit Test bằng Maven
       - name: Build and Test with Maven
         run: mvn -B test
-
-

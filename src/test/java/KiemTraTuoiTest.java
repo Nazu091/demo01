@@ -14,7 +14,7 @@ class KiemTraTuoiTest {
     @Test
     public void HL_Bien17(){
         String thucTe = kiemTraTuoi.KiemTraTrangThai(17);
-        String mongMuon = "Di hoc";
+        String mongMuon = "Di Hoc";
         assertEquals(mongMuon,thucTe);
     }
 
